@@ -1,0 +1,107 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 15px;
+}
+
+/* Calculator Box */
+.calculator {
+    width: 100%;
+    max-width: 320px;
+    padding: 20px;
+    background: #222;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* Display Screen */
+.display {
+    width: 100%;
+    height: 70px;
+    margin-bottom: 20px;
+    padding: 15px;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+    background: #eee;
+    color: #222;
+    font-size: 28px;
+    text-align: right;
+}
+
+/* Buttons Layout */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+}
+
+/* Button Design */
+button {
+    min-width: 0;
+    height: 60px;
+    border: none;
+    border-radius: 10px;
+    background: #444;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+button:hover {
+    background: #666;
+    transform: scale(1.03);
+}
+
+/* Operators */
+.operator {
+    background: #ff9500;
+}
+
+.operator:hover {
+    background: #e08500;
+}
+
+/* Clear Button */
+.clear {
+    background: #e74c3c;
+}
+
+.clear:hover {
+    background: #c0392b;
+}
+
+/* Equal Button */
+.equal {
+    background: #27ae60;
+    grid-column: span 2;
+}
+
+.equal:hover {
+    background: #219150;
+}
+
+/* Mobile Responsive */
+@media (max-width: 360px) {
+    .calculator {
+        padding: 15px;
+    }
+
+    button {
+        height: 55px;
+        font-size: 19px;
+    }
+}

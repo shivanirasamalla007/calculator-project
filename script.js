@@ -71,3 +71,21 @@ document.querySelector(".buttons").addEventListener("click", function(event) {
             : "0";
     }
 });
+document.addEventListener("keydown", function(event) {
+    const numberButton = document.querySelector(
+        `[data-number="${event.key}"]`
+    );
+
+    if (numberButton) {
+        numberButton.click();
+        return;
+    }
+
+    const operatorButton = document.querySelector(
+        `[data-operator="${event.key}"]`
+    );
+
+    if (operatorButton) {
+        operatorButton.click();
+    }
+});
